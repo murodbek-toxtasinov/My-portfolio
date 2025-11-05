@@ -27,7 +27,7 @@ body {
 .contact-section {
   margin: 30px 120px;
   background-color: #111111c7;
-  border: 2px solid #3d3f7f;
+  border: 2px solid #ff5500;
   border-radius: 20px;
   padding: 40px 60px;
   text-align: center;
@@ -38,7 +38,7 @@ body {
 
 .education-section {
   width: 80%;
-  margin: 60px auto;
+  margin: 5px auto;
 }
 
 .title {
@@ -51,7 +51,7 @@ body {
 .timeline {
   position: relative;
   margin-left: 50px;
-  border-left: 2px solid #5f5cff;
+  border-left: 2px solid #ff5500;
   padding-left: 40px;
 }
 
@@ -66,9 +66,9 @@ body {
   top: 10px;
   width: 20px;
   height: 20px;
-  background-color: #5f5cff;
+  background-color: #ff5500;
   border-radius: 50%;
-  box-shadow: 0 0 10px #5f5cff, 0 0 20px #5f5cff;
+  box-shadow: 0 0 10px #ff5500, 0 0 20px #ff5500;
 }
 
 .content-box {
@@ -86,19 +86,19 @@ body {
 
 .date {
   display: inline-block;
-  background-color: #4b4bff;
+  background-color: #ff5500;
   color: #fff;
   padding: 6px 18px;
   border-radius: 20px;
   font-size: 0.9rem;
   font-weight: 600;
-  box-shadow: 0 0 15px #5f5cff;
+  box-shadow: 0 0 15px ;
 }
 
 .heading {
   font-size: 1.4rem;
   margin: 15px 0 5px;
-  color: #a7a6ff;
+  color: #ffffff;
 }
 
 .sub-heading {
@@ -109,9 +109,9 @@ body {
 
 .tags span {
   display: inline-block;
-  background-color: rgba(90, 90, 255, 0.2);
-  color: #9b9aff;
-  border: 1px solid rgba(90, 90, 255, 0.5);
+  background-color: #ff5500(90, 90, 255, 0.2);
+  color: #ffffff;
+  border: 1px solid #ff5500(90, 90, 255, 0.5);
   padding: 5px 12px;
   border-radius: 20px;
   margin-right: 8px;
